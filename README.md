@@ -1,8 +1,14 @@
 # LitSquare Ink MD
 
+Live site: https://ink.litsquare.com/
+
+<a class="appstore-badge" href="https://apps.apple.com/us/app/litsquare-ink-md/id6757229815?mt=12&amp;itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6757229815" target="_blank" rel="noopener noreferrer">
+                <img class="appstore-badge__img" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1767916800" alt="Download on the App Store">
+              </a>
+
 Static site pipeline for the LitSquare Ink MD privacy policy.
 
-Live site: https://thierryc.github.io/LitSquare-Ink-MD/
+PrivacyPolicy: https://thierryc.github.io/LitSquare-Ink-MD/
 
 ## Development
 
