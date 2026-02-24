@@ -1,6 +1,6 @@
-# BluePen-Proof
+# LitSquare Ink MD
 
-Static site pipeline for the BluePen Proof privacy policy.
+Static site pipeline for the LitSquare Ink MD privacy policy.
 
 Live site: https://thierryc.github.io/LitSquare-Ink-MD/
 
